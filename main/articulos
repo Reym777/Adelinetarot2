@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:01:30.349241+00:00",
-  "reason": "draft:permitirnos-parar-en-el-mundo-y-respirar",
+  "updated_at": "2026-12-18T01:18:53.049811+00:00",
+  "reason": "normalize-slugs",
   "articles": [
     {
       "slug": "borrador-2",
@@ -256,7 +256,7 @@
       "updated_at": "2026-12-07T23:47:50.283773"
     },
     {
-      "slug": "permitirnos-parar-en-el-mundo-y-respirar",
+      "slug": "borrador-3",
       "title": "Borrador",
       "subtitle": null,
       "hero_image": null,
