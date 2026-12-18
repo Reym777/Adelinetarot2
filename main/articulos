@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T23:19:06.584821+00:00",
+  "updated_at": "2026-12-18T23:24:26.976846+00:00",
   "reason": "draft:borrador-4",
   "articles": [
     {
@@ -269,15 +269,15 @@
     },
     {
       "slug": "borrador-4",
-      "title": "bn",
+      "title": "LA TRAMPA DE LA INMEDIATEZ",
       "subtitle": null,
       "hero_image": null,
-      "excerpt": "Escribe tu articulo Este editor es visual: lo que ves aqui es lo que se publicara en el articulo final.",
-      "content": "<h2>Escribe tu articulo</h2>\n          <p>Este editor es visual: lo que ves aqui es lo que se publicara en el articulo final.</p>",
+      "excerpt": "URGENCIA, PRISA, INMEDIATEZ Bienvenido querido lector Hace unas semanas comencé a percibir variaciones en la forma en que me conecto con el tiempo.&nbsp; Me pregunté si era propio o si en gene",
+      "content": "<h2>URGENCIA, PRISA, INMEDIATEZ</h2><h2><span style=\"font-family: &quot;Cormorant Garamond&quot;, Georgia, &quot;Times New Roman&quot;, serif; font-size: 1.08rem; letter-spacing: 0.03em;\">Bienvenido querido lector</span><br></h2><div><span style=\"font-family: &quot;Cormorant Garamond&quot;, Georgia, &quot;Times New Roman&quot;, serif; font-size: 1.08rem; letter-spacing: 0.03em;\"><br></span></div><div><span style=\"font-family: &quot;Cormorant Garamond&quot;, Georgia, &quot;Times New Roman&quot;, serif; font-size: 1.08rem; letter-spacing: 0.03em;\">Hace unas semanas comencé a percibir variaciones en la forma en que me conecto con el tiempo.&nbsp;</span></div><div><span style=\"font-family: &quot;Cormorant Garamond&quot;, Georgia, &quot;Times New Roman&quot;, serif; font-size: 1.08rem; letter-spacing: 0.03em;\">Me pregunté si era propio o si en gene</span></div>",
       "author_name": "Adeline",
       "is_published": 0,
       "created_at": "2026-12-18T23:16:05.680348",
-      "updated_at": "2026-12-18T23:19:04.795456"
+      "updated_at": "2026-12-18T23:24:25.183762"
     }
   ]
 }
