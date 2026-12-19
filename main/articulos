@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T01:34:35.898213+00:00",
-  "reason": "draft:borrador-4",
+  "updated_at": "2026-12-19T04:32:20.372728+00:00",
+  "reason": "normalize-slugs",
   "articles": [
     {
       "slug": "borrador-2",
@@ -280,7 +280,7 @@
       "updated_at": "2026-12-18T23:27:24.332838"
     },
     {
-      "slug": "borrador-4",
+      "slug": "la-trampa-de-la-inmediatez-2",
       "title": "LA TRAMPA DE LA INMEDIATEZ",
       "subtitle": null,
       "hero_image": null,
