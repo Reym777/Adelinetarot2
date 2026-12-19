@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:32:20.372728+00:00",
-  "reason": "normalize-slugs",
+  "updated_at": "2026-12-19T04:32:28.768944+00:00",
+  "reason": "draft:borrador-4",
   "articles": [
     {
       "slug": "borrador-2",
@@ -290,6 +290,18 @@
       "is_published": 0,
       "created_at": "2026-12-19T01:34:34.029478",
       "updated_at": "2026-12-19T01:34:34.029478"
+    },
+    {
+      "slug": "borrador-4",
+      "title": "LA TRAMPA DE LA INMEDIATEZ",
+      "subtitle": null,
+      "hero_image": null,
+      "excerpt": "URGENCIA, PRISA, premura Bienvenido querido lector. Hace unas semanas comencé a percibir variaciones en la forma en que me conecto con el tiempo.&nbsp; Me pregunté si era una percepción propia o si cada individuo tiene l",
+      "content": "<h2>URGENCIA, PRISA, premura</h2><h2><span style=\"font-family: &quot;Cormorant Garamond&quot;, Georgia, &quot;Times New Roman&quot;, serif; font-size: 1.08rem; letter-spacing: 0.03em;\">Bienvenido querido lector.</span><br></h2><div><span style=\"font-family: &quot;Cormorant Garamond&quot;, Georgia, &quot;Times New Roman&quot;, serif; font-size: 1.08rem; letter-spacing: 0.03em;\"><br></span></div><div><span style=\"font-family: &quot;Cormorant Garamond&quot;, Georgia, &quot;Times New Roman&quot;, serif; font-size: 1.08rem; letter-spacing: 0.03em;\">Hace unas semanas comencé a percibir variaciones en la forma en que me conecto con el tiempo.&nbsp;</span></div><div><span style=\"font-size: 1.08rem; letter-spacing: 0.03em;\">Me pregunté si era una percepción propia o si cada individuo tiene la capacidad de sentirlo.&nbsp;</span></div><div><span style=\"font-size: 1.08rem; letter-spacing: 0.03em;\"><br></span></div><div><span style=\"font-size: 1.08rem; letter-spacing: 0.03em;\"><br></span></div>",
+      "author_name": "Adeline",
+      "is_published": 0,
+      "created_at": "2026-12-19T04:32:24.563053",
+      "updated_at": "2026-12-19T04:32:24.563053"
     }
   ]
 }
